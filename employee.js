@@ -53,10 +53,4 @@ function deleteEmployee(id) {
   }
 }
 
-module.exports = {
-  employees,
-  getEmployees,
-  addEmployee,
-  findEmployee,
-  deleteEmployee,
-};
+drtygh;
