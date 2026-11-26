@@ -42,9 +42,21 @@ function findEmployee(id) {
   return employees.find((emp) => emp.id === id);
 }
 
+function deleteEmployee(id) {
+  const index = employees.findIndex((emp) => emp.id === id);
+
+  if (index !== -1) {
+    employees.splice(index, 1);
+    console.log("Employee deleted successfully");
+  } else {
+    console.log("Employee not found");
+  }
+}
+
 module.exports = {
   employees,
   getEmployees,
   addEmployee,
   findEmployee,
+  deleteEmployee,
 };
