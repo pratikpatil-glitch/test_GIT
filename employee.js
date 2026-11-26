@@ -2,7 +2,7 @@
 const employees = [
   {
     id: 1,
-    name: "Pratik",
+    name: "Pratik Kumar",
     department: "IT",
     salary: 40000,
   },
